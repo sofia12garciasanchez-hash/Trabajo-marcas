@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nombre del Autor / Autores">
+    <title>Agenda - Calendario Mensual</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Cabecera global con logo -->
+    <header>
+        <a href="index.html">
+            <img src="logo.png" alt="Logo de la Agenda" class="logo">
+        </a>
+        <h1>Mi Agenda Organizativa</h1>
+    </header>
+
+    <!-- Menú de navegación principal -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="calendario.html" class="activo">Calendario Mensual</a></li>
+            <li><a href="semanal.html">Planificación Semanal</a></li>
+            <li><a href="tareas.html">Lista de Tareas</a></li>
+            <li><a href="bitacora.html">Bitácora</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <div class="contenedor-principal">
+        
+        <!-- Sección del Calendario (70% del ancho aprox.) -->
+        <main class="seccion-calendario">
+            
+            <!-- Encabezado del calendario con flechas de navegación -->
+            <div class="control-mes">
+                <button id="btn-anterior" aria-label="Mes anterior">&lsaquo;</button>
+                <h2 id="titulo-mes">Enero 2026</h2>
+                <button id="btn-siguiente" aria-label="Mes siguiente">&rsaquo;</button>
+            </div>
+
+            <!-- Tabla del calendario -->
+            <table class="tabla-calendario">
+                <thead>
+                    <tr>
+                        <th>Lu</th>
+                        <th>Ma</th>
+                        <th>Mi</th>
+                        <th>Ju</th>
+                        <th>Vi</th>
+                        <th>Sá</th>
+                        <th>Do</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpo-calendario">
+                    <!-- Ejemplo estático de una semana impar/par para maquetación CSS -->
+                    <tr class="semana-impar">
+                        <td></td><td></td><td>1</td><td>2</td><td>3</td>
+                        <td class="fin-semana">4</td><td class="fin-semana">5</td>
+                    </tr>
+                    <tr class="semana-par">
+                        <td>6</td><td>7</td><td>8</td><td>9</td><td>10</td>
+                        <td class="fin-semana">11</td><td class="fin-semana">12</td>
+                    </tr>
+                    <!-- Las demás semanas... -->
+                </tbody>
+            </table>
+        </main>
+
+        <!-- Contenido lateral (30% del ancho aprox.) -->
+        <aside class="lateral-imagenes">
+            <h3>Eventos y Efemérides</h3>
+            
+            <div class="tarjeta-imagen">
+                <img id="img-evento-1" src="enero1.jpg" alt="Año Nuevo">
+                <p><a id="link-evento-1" href="https://es.wikipedia.org/wiki/A%C3%B1o_Nuevo" target="_blank">Año Nuevo</a></p>
+            </div>
+
+            <div class="tarjeta-imagen">
+                <img id="img-evento-2" src="enero2.jpg" alt="Reyes Magos">
+                <p><a id="link-evento-2" href="https://es.wikipedia.org/wiki/Reyes_Magos" target="_blank">Día de Reyes</a></p>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- Pie de página global -->
+    <footer>
+        <p>Autores: Nombre 1 y Nombre 2</p>
+        <p><a href="[suspicious link removed]" target="_blank">IES Villablanca</a> | <a href="mailto:alumno@ejemplo.com">Contacto por Correo</a></p>
+    </footer>
+
+    <!-- Script de JavaScript (se cargará al final) -->
+    <script src="calendario.js"></script>
+</body>
+</html>
